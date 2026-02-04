@@ -1,0 +1,3676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outdoor Kitchens | Get the Outdoor Kitchen of Your Dreams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fff;
+    }
+
+    .container {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: #1a1a1a;
+      color: #fff;
+      padding: 10px 0;
+      text-align: center;
+      font-size: 0.85rem;
+      letter-spacing: 0.5px;
+    }
+
+    .top-bar span {
+      color: #2183DF;
+      font-weight: 600;
+    }
+
+    /* Navigation */
+    .nav {
+      background: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo-icon {
+      color: #2EAEEC;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #2EAEEC;
+    }
+
+    .nav-cta {
+      background: #2EAEEC;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: #2183DF;
+    }
+
+    /* Placeholder Bars */
+    .placeholder-bar {
+      background: #e0e0e0;
+      text-align: center;
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.85rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .placeholder-announcement {
+      padding: 0.75rem 1rem;
+      background: #f5f5f5;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .placeholder-nav {
+      padding: 1.25rem 2rem;
+      background: #e8e8e8;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .placeholder-footer {
+      padding: 3rem 2rem;
+      background: #333;
+      color: #999;
+      border-top: 1px solid #444;
+    }
+
+    /* Floating Contact Button */
+    .floating-cta {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #2EAEEC;
+      color: #fff;
+      padding: 14px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 20px rgba(46, 174, 236, 0.4);
+      z-index: 1000;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .floating-cta:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 30px rgba(46, 174, 236, 0.5);
+    }
+
+    @media (max-width: 768px) {
+      .floating-cta span {
+        display: none;
+      }
+      .floating-cta {
+        padding: 16px;
+        border-radius: 50%;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(90deg, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.7) 40%, rgba(0,0,0,0.3) 100%),
+                  url('https://urbanbonfire.com/cdn/shop/files/third-line--full33_edit_lr-1670875876085_f1408bac-ef1e-4398-bd3c-2fce0443a7f5.jpg?v=1736780090&width=5000') center/cover no-repeat;
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      color: #fff;
+    }
+
+    .hero-container {
+      width: 100%;
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 4rem 4rem;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero-single-cta {
+      display: inline-block;
+      background: #2EAEEC;
+      color: #fff;
+      padding: 16px 36px;
+      border-radius: 6px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-top: 2rem;
+      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+
+    .hero-single-cta:hover {
+      background: #2183DF;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 20px rgba(46, 174, 236, 0.4);
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: flex-end;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-actions .hero-single-cta {
+      margin-top: 0;
+    }
+
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.85);
+      flex-wrap: wrap;
+    }
+
+    .hero-stats span {
+      white-space: nowrap;
+    }
+
+    .stat-divider {
+      color: rgba(255,255,255,0.4);
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                    url('https://images.unsplash.com/photo-1567521464027-f127ff144326?w=1600') center/cover no-repeat;
+        text-align: center;
+      }
+      .hero-container {
+        padding: 3rem 1.5rem;
+      }
+      .hero-content {
+        max-width: 100%;
+      }
+      .hero-stats {
+        justify-content: center;
+      }
+      .hero-actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+      }
+    }
+
+    .hero-tagline {
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #2183DF;
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 4rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 600px;
+      margin: 0 0 2rem 0;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 768px) {
+      .hero-subtitle {
+        margin: 0 auto 2rem auto;
+      }
+    }
+
+    /* Toggle Section */
+    .toggle-section {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      padding: 1.5rem 2rem;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    .toggle-label {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 1rem;
+      display: block;
+      font-weight: 500;
+    }
+
+    .toggle-container {
+      display: flex;
+      background: rgba(0,0,0,0.3);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .toggle-btn {
+      padding: 16px 40px;
+      border: none;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      background: transparent;
+      color: rgba(255,255,255,0.7);
+    }
+
+    .toggle-btn.active {
+      background: #2EAEEC;
+      color: #fff;
+    }
+
+    .toggle-btn:hover:not(.active) {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+    }
+
+    /* Section Styles */
+    .section {
+      padding: 5rem 0;
+    }
+
+    .section > .container {
+      padding: 0 2rem;
+    }
+
+    .section-dark {
+      background: #1a1a1a;
+      color: #fff;
+    }
+
+    .section-gray {
+      background: #fff;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-header h2 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .section-header p {
+      font-size: 1.1rem;
+      color: #666;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    .section-dark .section-header p {
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* Section CTA */
+    .section-cta {
+      text-align: center;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .section-cta p {
+      font-size: 1.1rem;
+      color: #666;
+      margin-bottom: 1rem;
+    }
+
+    .inline-cta-btn {
+      display: inline-block;
+      background: #2EAEEC;
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .inline-cta-btn:hover {
+      background: #2183DF;
+      transform: translateY(-2px);
+    }
+
+    .commercial .inline-cta-btn {
+      background: #2183DF;
+    }
+
+    .commercial .inline-cta-btn:hover {
+      background: #1a6fc9;
+    }
+
+    /* Content Sections */
+    .content-section {
+      display: none;
+    }
+
+    .content-section.active {
+      display: block;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+    }
+
+    .feature-card {
+      text-align: center;
+      padding: 2rem 1.5rem;
+    }
+
+    .feature-icon {
+      width: 70px;
+      height: 70px;
+      background: #2EAEEC;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+    }
+
+    .feature-icon svg {
+      width: 32px;
+      height: 32px;
+      color: #fff;
+    }
+
+    .commercial .feature-icon {
+      background: #2183DF;
+    }
+
+    .feature-card h3 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .feature-card p {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* Product Options */
+    .products-section {
+      padding: 4rem 2rem;
+      background: #fff;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    }
+
+    .product-card-image {
+      height: 280px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .product-card-content {
+      padding: 2rem;
+      color: #333;
+    }
+
+    .product-card-content .tag {
+      display: inline-block;
+      background: #2EAEEC;
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 3px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 1rem;
+    }
+
+    .commercial .product-card-content .tag {
+      background: #2183DF;
+    }
+
+    .product-card-content h3 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .product-card-content p {
+      color: #666;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+    }
+
+    .product-card-content ul {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .product-card-content ul li {
+      padding: 0.4rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .product-card-content ul li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #2EAEEC;
+      font-weight: bold;
+    }
+
+    .commercial .product-card-content ul li::before {
+      color: #2183DF;
+    }
+
+    @media (max-width: 768px) {
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Brands Section */
+    .brands-section {
+      padding: 4rem 2rem;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .brands-section .section-header {
+      margin-bottom: 2rem;
+    }
+
+    .brands-section .section-header p {
+      color: #666;
+    }
+
+    .brands-grid {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 3rem 4rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-logo img {
+      height: 50px;
+      width: auto;
+      /*filter: grayscale(100%);
+      opacity: 0.6;*/
+      transition: all 0.3s;
+    }
+
+    .brand-logo img:hover {
+      filter: grayscale(0%);
+      opacity: 1;
+    }
+
+    /* Shop Online Section */
+    .shop-online-section {
+      padding: 4rem 2rem;
+      background: #fff;
+    }
+
+    .shop-online-section .section-header {
+      margin-bottom: 2.5rem;
+    }
+
+    .shop-categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .shop-category-card {
+      position: relative;
+      height: 280px;
+      border-radius: 6px;
+      overflow: hidden;
+      text-decoration: none;
+    }
+
+    .shop-category-image {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transition: transform 0.4s;
+    }
+
+    .shop-category-card:hover .shop-category-image {
+      transform: scale(1.1);
+    }
+
+    .shop-category-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.1) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.5rem;
+      color: #fff;
+    }
+
+    .shop-category-overlay h4 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .shop-category-overlay span {
+      font-size: 0.9rem;
+      color: #fff;
+      font-weight: 500;
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s, transform 0.3s;
+    }
+
+    .shop-category-card:hover .shop-category-overlay span {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .shop-all-cta {
+      text-align: center;
+      margin-top: 2.5rem;
+    }
+
+    .shop-online-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #2EAEEC;
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .shop-online-btn:hover {
+      background: #2183DF;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 992px) {
+      .shop-categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .shop-categories-grid {
+        grid-template-columns: 1fr;
+      }
+      .shop-category-card {
+        height: 200px;
+      }
+    }
+
+    /* Process Section */
+    .process-section {
+      padding: 4rem 2rem;
+      background: #f8f9fa;
+    }
+
+    .process-timeline {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      max-width: 1400px;
+      margin: 0 auto;
+      gap: 0;
+    }
+
+    .process-card {
+      flex: 1;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 6px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      max-width: 300px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .process-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    }
+
+    .process-card-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .process-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, #2EAEEC, #2183DF);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .process-step-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #2EAEEC;
+    }
+
+    .process-card h4 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 0.75rem;
+    }
+
+    .process-card p {
+      color: #666;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .process-arrow {
+      display: flex;
+      align-items: center;
+      padding: 0 0.75rem;
+      color: #2EAEEC;
+    }
+
+    @media (max-width: 1100px) {
+      .process-timeline {
+        flex-wrap: wrap;
+        gap: 1.5rem;
+      }
+      .process-arrow {
+        display: none;
+      }
+      .process-card {
+        flex: 1 1 calc(50% - 1rem);
+        max-width: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .process-card {
+        flex: 1 1 100%;
+      }
+    }
+
+    /* Also Available Section - Image Cards */
+    .also-available-section {
+      padding: 4rem 2rem;
+      background: #1a1a1a;
+      color: #fff;
+    }
+
+    .also-available-section .section-header p {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .also-available-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .available-card {
+      position: relative;
+      height: 200px;
+      border-radius: 6px;
+      overflow: hidden;
+      text-decoration: none;
+    }
+
+    .available-card-image {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transition: transform 0.4s;
+    }
+
+    .available-card:hover .available-card-image {
+      transform: scale(1.1);
+    }
+
+    .available-card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 100%);
+      display: flex;
+      align-items: flex-end;
+      padding: 1.25rem;
+    }
+
+    .available-card-overlay h4 {
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    @media (max-width: 992px) {
+      .also-available-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .also-available-grid {
+        grid-template-columns: 1fr;
+      }
+      .available-card {
+        height: 160px;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .product-card {
+        min-height: 350px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .brands-grid {
+        gap: 2rem;
+      }
+
+      .brand-logo {
+        font-size: 1.2rem;
+      }
+    }
+
+    /* Info Cards */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .info-card {
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .info-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    }
+
+    .info-card-img {
+      height: 200px;
+      background: #ddd center/cover no-repeat;
+    }
+
+    .info-card-content {
+      padding: 1.5rem;
+    }
+
+    .info-card h3 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    .info-card p {
+      color: #666;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .info-card .price {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.4rem;
+      color: #2EAEEC;
+      font-weight: 700;
+    }
+
+    .commercial .info-card .price {
+      color: #2183DF;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .service-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.25rem 1.5rem;
+      background: #fff;
+      border-radius: 3px;
+      border-left: 4px solid #2EAEEC;
+    }
+
+    .commercial .service-item {
+      border-left-color: #2183DF;
+    }
+
+    .service-item svg {
+      width: 24px;
+      height: 24px;
+      color: #2EAEEC;
+      flex-shrink: 0;
+    }
+
+    .commercial .service-item svg {
+      color: #2183DF;
+    }
+
+    .service-item span {
+      font-weight: 500;
+      color: #333;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, #2EAEEC 0%, #2183DF 100%);
+      color: #fff;
+    }
+
+    .commercial .cta-section {
+      background: linear-gradient(135deg, #2183DF 0%, #1a6fc9 100%);
+    }
+
+    .cta-section h2 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .cta-section p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+      margin-bottom: 2rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: #fff;
+      color: #1a1a1a;
+      padding: 16px 48px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      border-radius: 3px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .cta-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Testimonials Section */
+    .testimonials-section {
+      padding: 4rem 2rem;
+      background: #f8f9fa;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .testimonial-card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 6px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    .testimonial-stars {
+      color: #ffc107;
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+    }
+
+    .testimonial-text {
+      color: #444;
+      font-size: 1rem;
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, #2EAEEC, #2183DF);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .author-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .author-info strong {
+      color: #1a1a1a;
+      font-size: 0.95rem;
+    }
+
+    .author-info span {
+      color: #888;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 992px) {
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      padding: 4rem 2rem;
+      background: #fff;
+    }
+
+    .faq-grid {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #eee;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 1.5rem 0;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .faq-question span {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .faq-question svg {
+      color: #2EAEEC;
+      transition: transform 0.3s;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-question svg {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+      padding-bottom: 1.5rem;
+    }
+
+    .faq-answer p {
+      color: #666;
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+
+    /* Lead Form Section */
+    .form-section {
+      padding: 4rem 2rem;
+      background: #1a1a1a;
+    }
+
+    .form-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .form-intro {
+      color: #fff;
+    }
+
+    .form-intro h2 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .form-intro p {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    .form-benefits {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .form-benefits li {
+      padding: 0.75rem 0;
+      padding-left: 2rem;
+      position: relative;
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .form-benefits li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #2EAEEC;
+      font-weight: 700;
+    }
+
+    .lead-form {
+      background: #fff;
+      padding: 3rem;
+      border-radius: 6px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    }
+
+    .lead-form h3 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+      text-align: center;
+    }
+
+    .form-subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 2rem;
+      font-size: 1rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+      color: #333;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #ddd;
+      border-radius: 3px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #2EAEEC;
+    }
+
+    .commercial .form-group input:focus,
+    .commercial .form-group select:focus,
+    .commercial .form-group textarea:focus {
+      border-color: #2183DF;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 16px;
+      background: #2EAEEC;
+      color: #fff;
+      border: none;
+      border-radius: 3px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .form-submit:hover {
+      background: #2183DF;
+      transform: translateY(-2px);
+    }
+
+    .commercial .form-submit {
+      background: #2183DF;
+    }
+
+    .commercial .form-submit:hover {
+      background: #1a6fc9;
+    }
+
+    .form-note {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 1rem;
+    }
+
+    /* Why Choose Us - Redesigned */
+    .why-section {
+      padding: 4rem 2rem;
+      background: #fff;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .why-image {
+      position: relative;
+    }
+
+    .why-image img {
+      width: 100%;
+      border-radius: 6px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    }
+
+    .why-image .experience-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: #2EAEEC;
+      color: #fff;
+      padding: 1.5rem;
+      border-radius: 6px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(46, 174, 236, 0.4);
+    }
+
+    .commercial .why-image .experience-badge {
+      background: #2183DF;
+      box-shadow: 0 10px 30px rgba(33, 131, 223, 0.4);
+    }
+
+    .experience-badge .number {
+      font-family: 'Roboto', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .experience-badge .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 500;
+    }
+
+    .why-content h2 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #1a1a1a;
+    }
+
+    .why-content > p {
+      color: #666;
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      line-height: 1.8;
+    }
+
+    .why-list {
+      list-style: none;
+    }
+
+    .why-list li {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .why-list .icon-wrap {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, #2EAEEC, #2183DF);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .commercial .why-list .icon-wrap {
+      background: linear-gradient(135deg, #2183DF, #1a6fc9);
+    }
+
+    .why-list .icon-wrap svg {
+      width: 24px;
+      height: 24px;
+      color: #fff;
+    }
+
+    .why-list h4 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      color: #1a1a1a;
+    }
+
+    .why-list p {
+      color: #666;
+      font-size: 0.9rem;
+      margin: 0;
+    }
+
+    /* Gallery Section */
+    .gallery-section {
+      padding: 3rem 2rem;
+      background: #f8f9fa;
+    }
+
+    .gallery-section .container {
+      max-width: 1600px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(2, 200px);
+      gap: 1rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    .gallery-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .gallery-item:hover::after {
+      opacity: 1;
+    }
+
+    .gallery-item.featured {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    .gallery-item .overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 1.5rem;
+      color: #fff;
+      z-index: 1;
+      background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+      transform: translateY(100%);
+      transition: transform 0.3s;
+    }
+
+    .gallery-item:hover .overlay {
+      transform: translateY(0);
+    }
+
+    .gallery-item .overlay h4 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .gallery-item .overlay p {
+      font-size: 0.85rem;
+      opacity: 0.9;
+      margin: 0;
+    }
+
+    /* Financing Section */
+    .financing-section {
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    }
+
+    .financing-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .financing-highlight {
+      display: inline-block;
+      background: linear-gradient(135deg, #2EAEEC, #2183DF);
+      color: #fff;
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    .financing-content h2 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 2.5rem;
+      color: #fff;
+      margin-bottom: 0.5rem;
+    }
+
+    .financing-content .price-highlight {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #2EAEEC;
+      margin: 1rem 0;
+    }
+
+    .financing-content p {
+      color: rgba(255,255,255,0.7);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .financing-partners {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .financing-partners span {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.9rem;
+    }
+
+    .financing-partners img {
+      height: 30px;
+      opacity: 0.7;
+      filter: brightness(0) invert(1);
+    }
+
+    /* Design Styles Section */
+    .design-styles-section {
+      padding: 4rem 2rem;
+      background: #fff;
+    }
+
+    .design-styles-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .design-style-card {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      aspect-ratio: 3/4;
+      cursor: pointer;
+    }
+
+    .design-style-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .design-style-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .design-style-card .style-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 2rem 1.5rem 1.5rem;
+      background: linear-gradient(transparent, rgba(0,0,0,0.8));
+      color: #fff;
+    }
+
+    .design-style-card h4 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+
+    /* Entertaining Banner */
+    .entertaining-banner {
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, #2EAEEC 0%, #2183DF 100%);
+      text-align: center;
+    }
+
+    .entertaining-banner h2 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 2.2rem;
+      color: #fff;
+      margin: 0 0 1rem 0;
+    }
+
+    .entertaining-banner p {
+      color: rgba(255,255,255,0.9);
+      font-size: 1.2rem;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    /* Local Badge */
+    .local-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.1);
+      padding: 0.75rem 1.25rem;
+      border-radius: 50px;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: rgba(255,255,255,0.9);
+      font-size: 0.95rem;
+    }
+
+    .local-badge svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* Commercial Certifications */
+    .certifications-section {
+      padding: 4rem 2rem;
+      background: #f8f9fa;
+    }
+
+    .certifications-grid {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .cert-badge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.75rem;
+    }
+
+    .cert-icon {
+      width: 70px;
+      height: 70px;
+      background: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .cert-icon svg {
+      width: 35px;
+      height: 35px;
+      color: #2EAEEC;
+    }
+
+    .cert-badge span {
+      font-weight: 600;
+      color: #1a1a1a;
+      font-size: 0.9rem;
+    }
+
+    /* Commercial Highlights Banner */
+    .commercial-highlights {
+      padding: 3rem 2rem;
+      background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .highlight-item {
+      padding: 1.5rem;
+    }
+
+    .highlight-item svg {
+      width: 40px;
+      height: 40px;
+      color: #2EAEEC;
+      margin-bottom: 1rem;
+    }
+
+    .highlight-item h4 {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.1rem;
+      color: #fff;
+      margin: 0 0 0.5rem 0;
+    }
+
+    .highlight-item p {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.9rem;
+      margin: 0;
+    }
+
+    @media (max-width: 992px) {
+      .design-styles-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .highlights-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .financing-content h2 {
+        font-size: 1.8rem;
+      }
+      .financing-content .price-highlight {
+        font-size: 2.2rem;
+      }
+      .design-styles-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+      .design-style-card {
+        aspect-ratio: 1;
+      }
+      .certifications-grid {
+        gap: 2rem;
+      }
+    }
+
+    /* Mobile: always show gallery overlays */
+    @media (max-width: 768px) {
+      .gallery-item .overlay {
+        transform: translateY(0);
+        padding: 1rem;
+      }
+      .gallery-item::after {
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .why-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .why-image .experience-badge {
+        bottom: 20px;
+        right: 20px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 180px);
+      }
+
+      .gallery-item.featured {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .form-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .form-intro {
+        text-align: center;
+      }
+
+      .form-intro h2 {
+        font-size: 2rem;
+      }
+
+      .form-benefits {
+        display: inline-block;
+        text-align: left;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .lead-form {
+        padding: 1.5rem;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+      }
+
+      .gallery-item {
+        height: 200px;
+      }
+
+      .gallery-item.featured {
+        grid-column: span 1;
+        height: 280px;
+      }
+
+      .why-content h2 {
+        font-size: 2rem;
+      }
+    }
+
+    /* Footer */
+    .footer {
+      background: #111;
+      color: #fff;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .footer p {
+      opacity: 0.6;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      /* Global */
+      .container {
+        padding: 0 1rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      /* Hero Section */
+      .hero {
+        min-height: auto;
+        padding: 3rem 0;
+      }
+
+      .hero-container {
+        padding: 2rem 1rem;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+      }
+
+      .hero-subtitle {
+        font-size: 1.2rem;
+        max-width: 90%;
+      }
+
+      .hero-stats {
+        font-size: 1rem;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .local-badge {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+        margin-top: 1rem;
+      }
+
+      .toggle-section {
+        width: 100%;
+      }
+
+      .toggle-container {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .toggle-btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 1rem;
+      }
+
+      .hero-actions {
+        width: 100%;
+        margin-top: 1rem !important;
+      }
+
+      /* Section Headers */
+      .section-header h2 {
+        font-size: 1.75rem;
+      }
+
+      .section-header p {
+        font-size: 1rem;
+        max-width: 80%
+      }
+
+      /* Features Grid */
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .feature-card {
+        padding: 1.5rem;
+      }
+
+      .feature-icon {
+        width: 60px;
+        height: 60px;
+      }
+
+      .feature-icon svg {
+        width: 28px;
+        height: 28px;
+      }
+
+      /* Products Section */
+      .products-section {
+        padding: 3rem 1rem;
+      }
+
+      .products-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .product-card-image {
+        height: 200px;
+      }
+
+      .product-card-content {
+        padding: 1.5rem;
+      }
+
+      .product-card-content h3 {
+        font-size: 1.3rem;
+      }
+
+      .product-card-content ul {
+        font-size: 0.9rem;
+      }
+
+      /* Financing Section */
+      .financing-section {
+        padding: 3rem 1rem;
+      }
+
+      .financing-content h2 {
+        font-size: 1.5rem;
+      }
+
+      .financing-content .price-highlight {
+        font-size: 2rem;
+      }
+
+      .financing-content p {
+        font-size: 1rem;
+      }
+
+      .financing-partners {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .financing-partners img {
+        height: 25px;
+      }
+
+      /* Design Styles Section */
+      .design-styles-section {
+        padding: 3rem 1rem;
+      }
+
+      .design-styles-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+
+      .design-style-card {
+        aspect-ratio: 1;
+      }
+
+      .design-style-card h4 {
+        font-size: 1rem;
+      }
+
+      /* Entertaining Banner */
+      .entertaining-banner {
+        padding: 3rem 1rem;
+      }
+
+      .entertaining-banner h2 {
+        font-size: 1.5rem;
+      }
+
+      .entertaining-banner p {
+        font-size: 1rem;
+      }
+
+      /* Brands Section */
+      .brands-section {
+        padding: 3rem 1rem 2rem;
+      }
+
+      .brands-grid {
+        gap: 1.5rem;
+      }
+
+      .brand-logo {
+        width: 80px;
+        height: 50px;
+      }
+
+      .brand-logo img {
+        max-width: 60px;
+      }
+
+      /* Shop Online Section */
+      .shop-online-section {
+        padding: 2rem 1rem 3rem;
+      }
+
+      .shop-categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+
+      .shop-category-card {
+        height: 140px;
+      }
+
+      .shop-category-overlay h4 {
+        font-size: 1rem;
+      }
+
+      .shop-all-cta {
+        margin-top: 1.5rem;
+      }
+
+      /* Process Section */
+      .process-section {
+        padding: 3rem 1rem;
+      }
+
+      .process-timeline {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .process-arrow {
+        display: none;
+      }
+
+      .process-card {
+        flex: none;
+        width: 100%;
+        padding: 1.5rem;
+      }
+
+      .process-icon {
+        width: 48px;
+        height: 48px;
+      }
+
+      .process-icon svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      /* Also Available Section */
+      .also-available-section {
+        padding: 3rem 1rem;
+      }
+
+      .also-available-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+
+      .available-card {
+        height: 120px;
+      }
+
+      .available-card-overlay h4 {
+        font-size: 0.95rem;
+      }
+
+      /* Why Section */
+      .why-section {
+        padding: 3rem 1rem;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .why-image img {
+        height: 250px;
+      }
+
+      .experience-badge {
+        bottom: 15px;
+        right: 15px;
+        padding: 1rem;
+      }
+
+      .experience-badge .number {
+        font-size: 2rem;
+      }
+
+      .why-content h2 {
+        font-size: 1.75rem;
+      }
+
+      .why-list li {
+        gap: 1rem;
+      }
+
+      .why-list .icon-wrap {
+        width: 40px;
+        height: 40px;
+      }
+
+      .why-list h4 {
+        font-size: 1rem;
+      }
+
+      /* Gallery Section */
+      .gallery-section {
+        padding: 3rem 1rem;
+      }
+
+      .gallery-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .gallery-item,
+      .gallery-item.featured {
+        grid-column: auto;
+        grid-row: auto;
+        height: 200px;
+        border-radius: 8px;
+      }
+
+      .gallery-item img {
+        border-radius: 8px;
+      }
+
+      /* Testimonials Section */
+      .testimonials-section {
+        padding: 3rem 1rem;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .testimonial-card {
+        padding: 1.5rem;
+      }
+
+      .testimonial-text {
+        font-size: 0.95rem;
+      }
+
+      /* FAQ Section */
+      .faq-section {
+        padding: 3rem 1rem;
+      }
+
+      .faq-grid {
+        max-width: 100%;
+      }
+
+      .faq-question {
+        padding: 1.25rem 0;
+        gap: 1rem;
+      }
+
+      .faq-question span {
+        font-size: 0.95rem;
+        line-height: 1.4;
+        text-align: left;
+      }
+
+      .faq-question svg {
+        width: 18px;
+        height: 18px;
+        min-width: 18px;
+      }
+
+      .faq-answer p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+
+      .faq-item.active .faq-answer {
+        padding-bottom: 1rem;
+      }
+
+      /* Form Section */
+      .form-section {
+        padding: 3rem 1rem;
+      }
+
+      .form-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .form-intro {
+        text-align: center;
+      }
+
+      .form-intro h2 {
+        font-size: 1.75rem;
+      }
+
+      .form-benefits {
+        display: inline-block;
+        text-align: left;
+      }
+
+      .lead-form {
+        padding: 1.5rem;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      /* Commercial Sections */
+      .certifications-section {
+        padding: 3rem 1rem;
+      }
+
+      .certifications-grid {
+        gap: 1.5rem;
+      }
+
+      .cert-icon {
+        width: 55px;
+        height: 55px;
+      }
+
+      .cert-icon svg {
+        width: 28px;
+        height: 28px;
+      }
+
+      .cert-badge span {
+        font-size: 0.8rem;
+      }
+
+      .commercial-highlights {
+        padding: 3rem 1rem;
+      }
+
+      .highlights-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .highlight-item svg {
+        width: 32px;
+        height: 32px;
+      }
+
+      .highlight-item h4 {
+        font-size: 1rem;
+      }
+
+      /* Floating CTA */
+      .floating-cta {
+        bottom: 15px;
+        right: 15px;
+        padding: 12px 16px;
+      }
+
+      .floating-cta span {
+        display: none;
+      }
+
+      /* Section CTAs */
+      .section-cta p {
+        font-size: 0.95rem;
+      }
+
+      .inline-cta-btn {
+        padding: 12px 24px;
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 3rem;
+      }
+
+      .hero-stats {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.25rem;
+      }
+
+      .stat-divider {
+        display: none;
+      }
+
+      .section-header h2 {
+        font-size: 2rem;
+      }
+
+      .design-styles-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .shop-categories-grid,
+      .also-available-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .shop-category-card,
+      .available-card {
+        height: 160px;
+      }
+
+      .gallery-item,
+      .gallery-item.featured {
+        height: 180px;
+      }
+
+      .certifications-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .cert-badge {
+        width: 100%;
+        max-width: 200px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Placeholder Announcement Bar -->
+  <div class="placeholder-bar placeholder-announcement">
+    Announcement Bar
+  </div>
+
+  <!-- Placeholder Navigation -->
+  <div class="placeholder-bar placeholder-nav">
+    Navigation / Menu
+  </div>
+
+  <!-- Floating Contact Button -->
+  <a href="#residential-form" class="floating-cta">
+    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+    <span>Get a Free Quote</span>
+  </a>
+
+  <header class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-tagline">Premium Outdoor Living</p>
+        <h1>Get the Outdoor Kitchen of Your Dreams</h1>
+        <p class="hero-subtitle">
+          Receive top-notch advice from design experts and professional support services for your outdoor kitchen.
+        </p>
+
+        <div class="hero-stats">
+          <span>500+ Kitchens Built</span>
+          <span class="stat-divider">•</span>
+          <span>★★★★★ 4.9 Rating</span>
+          <span class="stat-divider">•</span>
+          <span>15+ Years Experience</span>
+        </div>
+
+        <div class="local-badge">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          Proudly Serving Ottawa/Gatineau Since 2009
+        </div>
+
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+          <div class="toggle-section">
+            <span class="toggle-label">I'm Looking For</span>
+            <div class="toggle-container">
+              <button class="toggle-btn active" data-target="residential">Residential</button>
+              <button class="toggle-btn" data-target="commercial">Commercial</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Residential Content -->
+  <div id="residential" class="content-section active">
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <h2>Complete Outdoor Kitchen Solutions</h2>
+          <p>Custom-designed cooking spaces built for how you entertain</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path></svg>
+            </div>
+            <h3>Grill Stations</h3>
+            <p>Built-in gas grills, charcoal setups, and smoker integrations</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+            </div>
+            <h3>Custom Islands</h3>
+            <p>Stone, stucco, or tile islands with granite or concrete countertops</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+            </div>
+            <h3>Prep & Cleanup</h3>
+            <p>Outdoor sinks, prep stations, and waste management solutions</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
+            </div>
+            <h3>Outdoor Appliances</h3>
+            <p>Fridges, ice makers, kegerators, warming drawers & pizza ovens</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Choose Your Build</h2>
+          <p>Whether you want a turnkey solution or a fully custom design, we've got you covered</p>
+        </div>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-card-image" style="background-image: url('https://urbanbonfire.com/cdn/shop/files/image1c.webp?v=1737064028&width=5000')"></div>
+            <div class="product-card-content">
+              <span class="tag">Most Popular</span>
+              <h3>Custom Outdoor Kitchens</h3>
+              <p>Designed from scratch to fit your space, style, and cooking preferences. Our team works with you to create a one-of-a-kind outdoor kitchen.</p>
+              <ul>
+                <li>Free on-site design consultation</li>
+                <li>3D renderings before construction</li>
+                <li>Choice of materials & finishes</li>
+                <li>Any layout or configuration</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-image" style="background-image: url('https://urbanbonfire.com/cdn/shop/files/Blog_Post_4800_x_2700.jpg?v=1754577823&width=4000')"></div>
+            <div class="product-card-content">
+              <span class="tag">Quick Install</span>
+              <h3>Prebuilt Kitchen Islands</h3>
+              <p>Ready-to-install modular islands that deliver quality and style without the wait. Perfect for those who want a faster path to outdoor cooking.</p>
+              <ul>
+                <li>Ships within 2-4 weeks</li>
+                <li>Professional installation included</li>
+                <li>Multiple sizes & configurations</li>
+                <li>Easy to expand later</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta">
+          <p>Ready to start your outdoor kitchen project?</p>
+          <a href="#residential-form" class="inline-cta-btn">Get Your Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="financing-section">
+      <div class="financing-content">
+        <span class="financing-highlight">Flexible Financing Available</span>
+        <h2>Make Your Dream Kitchen a Reality</h2>
+        <div class="price-highlight">As low as $199/month</div>
+        <p>Affordable monthly payments with approved credit. Get pre-qualified in minutes with no impact to your credit score.</p>
+        <div class="financing-partners">
+          <span>Financing provided by</span>
+          <img src="https://cdn-assets.affirm.com/images/black_logo-transparent_bg.png" alt="Affirm">
+          <img src="https://www.milleniummechanical.ca/wp-content/uploads/financeit-logo.png" alt="Financeit">
+        </div>
+      </div>
+    </section>
+
+    <section class="design-styles-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Find Your Style</h2>
+          <p>Explore design aesthetics that match your home and lifestyle</p>
+        </div>
+        <div class="design-styles-grid">
+          <div class="design-style-card">
+            <img src="https://urbanbonfire.com/cdn/shop/files/Frontiers_Urban_Bonfire_Shoot-4.jpg?crop=center&height=3500&v=1734441683&width=3500" alt="Modern outdoor kitchen">
+            <div class="style-overlay">
+              <h4>Modern</h4>
+            </div>
+          </div>
+          <div class="design-style-card">
+            <img src="https://urbanbonfire.com/cdn/shop/files/image1b.jpg?crop=center&height=2600&v=1737063764&width=2600" alt="Traditional outdoor kitchen">
+            <div class="style-overlay">
+              <h4>Traditional</h4>
+            </div>
+          </div>
+          <div class="design-style-card">
+            <img src="https://urbanbonfire.com/cdn/shop/files/third-line--full33_edit_lr-1670875876085_f1408bac-ef1e-4398-bd3c-2fce0443a7f5.jpg?crop=center&height=3500&v=1736780090&width=3500" alt="Rustic outdoor kitchen">
+            <div class="style-overlay">
+              <h4>Rustic</h4>
+            </div>
+          </div>
+          <div class="design-style-card">
+            <img src="https://urbanbonfire.com/cdn/shop/files/Email_Squares_3000x3000_1.jpg?crop=center&height=2800&v=1759240190&width=2800" alt="Contemporary outdoor kitchen">
+            <div class="style-overlay">
+              <h4>Contemporary</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="entertaining-banner">
+      <h2>Perfect for Entertaining</h2>
+      <p>Host unforgettable gatherings with family and friends. From casual cookouts to elegant dinner parties, your outdoor kitchen becomes the heart of every celebration.</p>
+    </section>
+
+    <section class="brands-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Brands We Trust</h2>
+          <p>We partner with the industry's leading manufacturers</p>
+        </div>
+        <div class="brands-grid">
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Napoleon"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Broil King"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Urban Bonfire"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Crown Verity"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Mont Alpi"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Stoll Industries"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-online-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop Outdoor Kitchen Products Online</h2>
+          <p>Browse our full catalog and order online.</p>
+        </div>
+        <div class="shop-categories-grid">
+          <a href="/outdoor-kitchen-products/grills" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://www.napoleon.com/sites/default/files/products/PRO500RSIBPSS-3-Web-Gallery-05-PrestigePro-500-3-RSIB-Life-Grill-Food.jpg')"></div>
+            <div class="shop-category-overlay">
+              <h4>Grills</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+          <a href="/outdoor-kitchen-products/islands" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://www.stollindustries.com/wp-content/uploads/2021/12/DSC06349.jpg')"></div>
+            <div class="shop-category-overlay">
+              <h4>Islands</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+          <a href="/outdoor-kitchen-products/refrigeration" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://zephyronline.com/wp-content/uploads/2023/07/Presrv-Outdoor-Refrigerator-door-configuration-1-2.jpg')"></div>
+            <div class="shop-category-overlay">
+              <h4>Refrigeration</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+          <a href="/outdoor-kitchen-products/accessories" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://www.napoleon.com/sites/default/files/images/2023-11/grillsblog-ribroastrack-grillingaccessories.jpg')"></div>
+            <div class="shop-category-overlay">
+              <h4>Accessories</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+        </div>
+        <div class="shop-all-cta">
+          <a href="/outdoor-kitchen-products" class="shop-online-btn">
+            Browse All Products
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Simple Process</h2>
+          <p>From first call to first cookout — here's how we work</p>
+        </div>
+        <div class="process-timeline">
+          <div class="process-card">
+            <div class="process-card-header">
+              <div class="process-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+              </div>
+              <span class="process-step-label">Step 1</span>
+            </div>
+            <h4>Free Consultation</h4>
+            <p>We visit your space, discuss your vision, and take measurements. No pressure, no obligation.</p>
+          </div>
+          <div class="process-arrow">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          </div>
+          <div class="process-card">
+            <div class="process-card-header">
+              <div class="process-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+              </div>
+              <span class="process-step-label">Step 2</span>
+            </div>
+            <h4>Custom Design</h4>
+            <p>Our team creates 3D renderings so you can see exactly what your outdoor kitchen will look like.</p>
+          </div>
+          <div class="process-arrow">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          </div>
+          <div class="process-card">
+            <div class="process-card-header">
+              <div class="process-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+              </div>
+              <span class="process-step-label">Step 3</span>
+            </div>
+            <h4>Build & Install</h4>
+            <p>We handle permits, construction, plumbing, gas, and electrical. You just wait for the big reveal.</p>
+          </div>
+          <div class="process-arrow">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          </div>
+          <div class="process-card">
+            <div class="process-card-header">
+              <div class="process-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"></path></svg>
+              </div>
+              <span class="process-step-label">Step 4</span>
+            </div>
+            <h4>Fire It Up</h4>
+            <p>We walk you through everything, answer questions, and leave you ready to grill.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="also-available-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Also Available</h2>
+          <p>Complete your outdoor living space</p>
+        </div>
+        <div class="also-available-grid">
+          <a href="/outdoor-heating" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1571168136613-46401b03904e?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Fire Pits & Heaters</h4>
+            </div>
+          </a>
+          <a href="/patio-furniture" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Patio Furniture</h4>
+            </div>
+          </a>
+          <a href="/pergolas-shade" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Pergolas & Shade</h4>
+            </div>
+          </a>
+          <a href="/outdoor-lighting" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Outdoor Lighting</h4>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section">
+      <div class="why-grid">
+        <div class="why-image">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600" alt="Outdoor kitchen installation">
+          <div class="experience-badge">
+            <div class="number">15+</div>
+            <div class="label">Years Experience</div>
+          </div>
+        </div>
+        <div class="why-content">
+          <h2>Why Homeowners Choose Us</h2>
+          <p>We're not just contractors — we're outdoor living enthusiasts who understand what makes a backyard special. From your first call to your first cookout, we're with you every step.</p>
+          <ul class="why-list">
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <div>
+                <h4>Design-First Approach</h4>
+                <p>Free consultation with 3D renderings so you see it before we build it</p>
+              </div>
+            </li>
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+              </div>
+              <div>
+                <h4>Turnkey Installation</h4>
+                <p>We handle permits, HOA approvals, and all the heavy lifting</p>
+              </div>
+            </li>
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              </div>
+              <div>
+                <h4>5-Year Warranty</h4>
+                <p>Industry-leading guarantee on all workmanship and materials</p>
+              </div>
+            </li>
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <div>
+                <h4>Flexible Financing</h4>
+                <p>Easy payment plans to fit your budget, starting at 0% APR</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="section-cta" style="margin-top: 3rem;">
+        <p>Join hundreds of happy homeowners</p>
+        <a href="#residential-form" class="inline-cta-btn">Schedule Your Free Consultation</a>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Work</h2>
+          <p>See what we've built for homeowners like you</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item featured">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Luxury outdoor kitchen">
+            <div class="overlay">
+              <h4>The Martinez Residence</h4>
+              <p>Full outdoor kitchen with pizza oven</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Modern grill setup">
+            <div class="overlay">
+              <h4>Modern Minimalist</h4>
+              <p>Built-in grill station</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400" alt="BBQ island">
+            <div class="overlay">
+              <h4>BBQ Island</h4>
+              <p>Stone finish with bar seating</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=400" alt="Pool house kitchen">
+            <div class="overlay">
+              <h4>Pool House</h4>
+              <p>Entertainment-ready setup</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=400" alt="Covered outdoor kitchen">
+            <div class="overlay">
+              <h4>Covered Kitchen</h4>
+              <p>All-weather cooking space</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Customers Say</h2>
+          <p>Real reviews from real homeowners</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The team transformed our backyard into an entertainer's dream. From the initial design to final installation, they were professional and detail-oriented. We use our outdoor kitchen almost every weekend now!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">JT</div>
+              <div class="author-info">
+                <strong>Jean-Pierre Tremblay</strong>
+                <span>Gatineau, QC</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"We went with the custom option and couldn't be happier. The 3D rendering really helped us visualize everything before construction started. Worth every penny."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SM</div>
+              <div class="author-info">
+                <strong>Sarah Mitchell</strong>
+                <span>Ottawa, ON</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Professional from start to finish. They handled all the permits and HOA approvals. The prefab island was installed in a day and looks like it was custom built for our space."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">DC</div>
+              <div class="author-info">
+                <strong>David Chen</strong>
+                <span>Orléans, ON</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+          <p>Everything you need to know before getting started</p>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How long does installation take?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Prefab islands can be installed in 1-2 days. Custom outdoor kitchens typically take 2-4 weeks depending on complexity, materials, and any required permits or utilities work.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Do you handle permits and inspections?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! We handle all necessary municipal permits and inspections for Ottawa, Gatineau, and surrounding areas. Our team is experienced with local building codes in both Ontario and Quebec.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What's included in the design process?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Our design process includes a free on-site consultation, measurements, 3D renderings so you can visualize your kitchen before we build, material selection guidance, and a detailed proposal with transparent pricing.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Do you offer financing options?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, we offer flexible financing options starting at 0% APR for qualified buyers. We can discuss payment plans during your consultation to find an option that fits your budget.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What materials do you use?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>We use premium, weather-resistant materials including stainless steel, natural stone, stucco, tile, granite, and concrete. All materials are selected to withstand Canadian winters and backed by our warranty.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What does the warranty cover?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Our 5-year warranty covers all workmanship and structural components. Individual appliances and equipment carry their manufacturer warranties, which we help you register and manage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="form-container">
+        <div class="form-intro">
+          <h2>Get in Touch</h2>
+          <p>Fill out the form below and our team will get back to you within 24 hours.</p>
+          <ul class="form-benefits">
+            <li>Free in-home consultation</li>
+            <li>Custom 3D design rendering</li>
+            <li>No-obligation quote</li>
+            <li>Financing options available</li>
+          </ul>
+        </div>
+        <form class="lead-form" id="residential-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-name">Name *</label>
+              <input type="text" id="res-name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="res-email">Email *</label>
+              <input type="email" id="res-email" name="email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-company">Company (optional)</label>
+              <input type="text" id="res-company" name="company">
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Phone *</label>
+              <input type="tel" id="res-phone" name="phone" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="res-address">Project Address *</label>
+            <input type="text" id="res-address" name="address" required>
+          </div>
+          <div class="form-group">
+            <label for="res-type">Kitchen Type *</label>
+            <select id="res-type" name="kitchen_type" required>
+              <option value="">Select type...</option>
+              <option value="custom">Custom Outdoor Kitchen</option>
+              <option value="prefab">Prefab Kitchen Island</option>
+              <option value="renovation">Kitchen Renovation</option>
+              <option value="not-sure">Not Sure Yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="res-details">Tell Us About Your Project *</label>
+            <textarea id="res-details" name="details" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="res-timeline">Project Timeline</label>
+            <select id="res-timeline" name="timeline">
+              <option value="">Select timeline...</option>
+              <option value="asap">As soon as possible</option>
+              <option value="1-3months">1-3 months</option>
+              <option value="3-6months">3-6 months</option>
+              <option value="6-12months">6-12 months</option>
+              <option value="planning">Just planning ahead</option>
+            </select>
+          </div>
+          <button type="submit" class="form-submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- Commercial Content -->
+  <div id="commercial" class="content-section commercial">
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <h2>Commercial Outdoor Kitchen Systems</h2>
+          <p>High-capacity cooking stations engineered for restaurants, resorts, and venues</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path></svg>
+            </div>
+            <h3>Commercial Grill Lines</h3>
+            <p>Multi-burner stations, flat tops, and char-broilers for high-volume service</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+            </div>
+            <h3>Custom Fabrication</h3>
+            <p>Stainless steel islands and prep stations built to your exact specifications</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+            </div>
+            <h3>Full Plumbing & Gas</h3>
+            <p>Commercial-grade utilities with proper drainage and ventilation systems</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+            </div>
+            <h3>Code Compliant</h3>
+            <p>Designed to meet health department, fire safety, and ADA requirements</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Commercial Solutions</h2>
+          <p>From turnkey installations to fully custom builds for any scale</p>
+        </div>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-card-image" style="background-image: url('https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800')"></div>
+            <div class="product-card-content">
+              <span class="tag">Full Service</span>
+              <h3>Custom Commercial Kitchens</h3>
+              <p>Engineered from the ground up for your specific operation. We design, build, and install outdoor kitchens that meet the demands of commercial foodservice.</p>
+              <ul>
+                <li>Site assessment & feasibility study</li>
+                <li>CAD drawings & engineering plans</li>
+                <li>Health code & permit coordination</li>
+                <li>Phased installation options</li>
+              </ul>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-card-image" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800')"></div>
+            <div class="product-card-content">
+              <span class="tag">Modular</span>
+              <h3>Commercial Kitchen Stations</h3>
+              <p>Pre-engineered cooking stations and prep areas that can be configured to your needs. Ideal for seasonal operations or expanding existing patio service.</p>
+              <ul>
+                <li>NSF-certified equipment</li>
+                <li>Faster deployment timeline</li>
+                <li>Scalable configurations</li>
+                <li>Easy to relocate if needed</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta">
+          <p>Ready to discuss your commercial project?</p>
+          <a href="#commercial-form" class="inline-cta-btn">Request a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="certifications-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built to Code, Certified for Safety</h2>
+          <p>All our commercial installations meet the highest industry standards</p>
+        </div>
+        <div class="certifications-grid">
+          <div class="cert-badge">
+            <div class="cert-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+            </div>
+            <span>NSF Certified</span>
+          </div>
+          <div class="cert-badge">
+            <div class="cert-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+            </div>
+            <span>Health Dept. Compliant</span>
+          </div>
+          <div class="cert-badge">
+            <div class="cert-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path></svg>
+            </div>
+            <span>Fire Safety Approved</span>
+          </div>
+          <div class="cert-badge">
+            <div class="cert-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <span>ADA Compliant</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="commercial-highlights">
+      <div class="highlights-grid">
+        <div class="highlight-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          <h4>Quick Turnaround</h4>
+          <p>Minimize business downtime with efficient installation schedules designed around your operations</p>
+        </div>
+        <div class="highlight-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          <h4>Staff Training Included</h4>
+          <p>Complete equipment training for your team to ensure safe and efficient operation from day one</p>
+        </div>
+        <div class="highlight-item">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+          <h4>Dedicated Project Manager</h4>
+          <p>Single point of contact from design through installation and ongoing support</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Commercial-Grade Equipment</h2>
+          <p>We source from the industry's most trusted commercial brands</p>
+        </div>
+        <div class="brands-grid">
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Napoleon"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Broil King"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Urban Bonfire"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Crown Verity"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Mont Alpi"></div>
+          <div class="brand-logo"><img src="https://www.napoleon.com/themes/custom/de_theme/logo.svg" alt="Stoll Industries"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-online-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop Our Catalogue</h2>
+          <p>Browse our full range of commercial outdoor kitchen equipment</p>
+        </div>
+        <div class="shop-categories-grid">
+          <a href="/commercial-outdoor-kitchen-products/grills" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400')"></div>
+            <div class="shop-category-overlay">
+              <h4>Commercial Grills</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+          <a href="/commercial-outdoor-kitchen-products/prep-stations" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400')"></div>
+            <div class="shop-category-overlay">
+              <h4>Prep Stations</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+          <a href="/commercial-outdoor-kitchen-products/refrigeration" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=400')"></div>
+            <div class="shop-category-overlay">
+              <h4>Refrigeration</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+          <a href="/commercial-outdoor-kitchen-products/accessories" class="shop-category-card">
+            <div class="shop-category-image" style="background-image: url('https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?w=400')"></div>
+            <div class="shop-category-overlay">
+              <h4>Accessories</h4>
+              <span>Shop Now</span>
+            </div>
+          </a>
+        </div>
+        <div class="shop-all-cta">
+          <a href="/commercial-outdoor-kitchen-products" class="shop-online-btn">
+            View All Products
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="also-available-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Also Available</h2>
+          <p>Complete your outdoor dining experience</p>
+        </div>
+        <div class="also-available-grid">
+          <a href="/commercial-heating" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Commercial Heaters</h4>
+            </div>
+          </a>
+          <a href="/commercial-furniture" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Commercial Furniture</h4>
+            </div>
+          </a>
+          <a href="/shade-structures" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Shade Structures</h4>
+            </div>
+          </a>
+          <a href="/commercial-av" class="available-card">
+            <div class="available-card-image" style="background-image: url('https://images.unsplash.com/photo-1513694203232-719a280e022f?w=400')"></div>
+            <div class="available-card-overlay">
+              <h4>Lighting & AV</h4>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section">
+      <div class="why-grid">
+        <div class="why-image">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600" alt="Commercial kitchen installation">
+          <div class="experience-badge">
+            <div class="number">200+</div>
+            <div class="label">Projects Completed</div>
+          </div>
+        </div>
+        <div class="why-content">
+          <h2>Why Businesses Trust Us</h2>
+          <p>We understand the demands of commercial foodservice. Our team has built outdoor kitchens for Michelin-starred restaurants, five-star resorts, and everything in between.</p>
+          <ul class="why-list">
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              </div>
+              <div>
+                <h4>Code Compliance Experts</h4>
+                <p>We navigate health codes, fire safety, and ADA requirements so you don't have to</p>
+              </div>
+            </li>
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"></path></svg>
+              </div>
+              <div>
+                <h4>Minimal Downtime</h4>
+                <p>Phased installations designed to keep your business running during construction</p>
+              </div>
+            </li>
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+              </div>
+              <div>
+                <h4>Staff Training Included</h4>
+                <p>Your team gets hands-on training on all equipment operation and maintenance</p>
+              </div>
+            </li>
+            <li>
+              <div class="icon-wrap">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+              </div>
+              <div>
+                <h4>Ongoing Support</h4>
+                <p>Maintenance contracts and priority service to keep your kitchen running smoothly</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="section-cta" style="margin-top: 3rem;">
+        <p>Let's discuss your commercial kitchen project</p>
+        <a href="#commercial-form" class="inline-cta-btn">Talk to Our Commercial Team</a>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <p>Commercial installations we're proud of</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item featured">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800" alt="Restaurant outdoor kitchen">
+            <div class="overlay">
+              <h4>Coastal Bistro</h4>
+              <p>Full patio kitchen expansion</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400" alt="Hotel pool bar">
+            <div class="overlay">
+              <h4>Grand Resort</h4>
+              <p>Poolside grill station</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=400" alt="Event venue">
+            <div class="overlay">
+              <h4>Vineyard Estate</h4>
+              <p>Wedding venue kitchen</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400" alt="Upscale restaurant">
+            <div class="overlay">
+              <h4>Downtown Steakhouse</h4>
+              <p>Rooftop dining expansion</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?w=400" alt="Country club">
+            <div class="overlay">
+              <h4>Oak Hills CC</h4>
+              <p>Members-only outdoor bar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Trusted by Industry Leaders</h2>
+          <p>See why restaurants and venues choose us</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"They understood our high-volume needs and designed a kitchen that keeps up with our busiest nights. The phased installation meant zero downtime for our restaurant."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MC</div>
+              <div class="author-info">
+                <strong>Michael Chen</strong>
+                <span>Executive Chef, Harbor Grill</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"From health code compliance to ADA requirements, they handled everything. Our new poolside kitchen has been a major revenue driver for the resort."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">LP</div>
+              <div class="author-info">
+                <strong>Lisa Patterson</strong>
+                <span>GM, Oceanview Resort</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The commercial team's expertise was evident from day one. They anticipated challenges we hadn't even considered. True professionals."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RW</div>
+              <div class="author-info">
+                <strong>Robert Wilson</strong>
+                <span>Owner, Wilson Event Venues</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Commercial FAQ</h2>
+          <p>Common questions from restaurant owners and venue operators</p>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Can you work around our business hours?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Absolutely. We offer phased installations and can schedule work during off-hours to minimize disruption to your operations. Many projects are completed with zero business downtime.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Do you handle health department approvals?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Our commercial team is experienced with health codes, fire safety requirements, and ADA compliance. We coordinate all inspections and ensure your kitchen meets all regulatory standards.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What commercial equipment brands do you carry?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>We partner with leading commercial brands including Hestan, Kalamazoo, Viking, Lynx, and more. All equipment is NSF-certified and built for high-volume commercial use.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Do you offer maintenance contracts?</span>
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, we offer ongoing maintenance and support contracts for commercial clients. This includes priority service calls, preventive maintenance, and staff training on equipment care.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="form-container">
+        <div class="form-intro">
+          <h2>Get in Touch</h2>
+          <p>Fill out the form below and our team will get back to you within 24 hours.</p>
+          <ul class="form-benefits">
+            <li>Free on-site consultation</li>
+            <li>Custom commercial design plans</li>
+            <li>No-obligation quote</li>
+            <li>Dedicated project manager</li>
+          </ul>
+        </div>
+        <form class="lead-form" id="commercial-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="com-name">Name *</label>
+              <input type="text" id="com-name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="com-email">Email *</label>
+              <input type="email" id="com-email" name="email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="com-company">Company *</label>
+              <input type="text" id="com-company" name="company" required>
+            </div>
+            <div class="form-group">
+              <label for="com-phone">Phone *</label>
+              <input type="tel" id="com-phone" name="phone" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="com-address">Project Address *</label>
+            <input type="text" id="com-address" name="address" required>
+          </div>
+          <div class="form-group">
+            <label for="com-type">Kitchen Type *</label>
+            <select id="com-type" name="kitchen_type" required>
+              <option value="">Select type...</option>
+              <option value="custom-commercial">Custom Commercial Kitchen</option>
+              <option value="modular">Modular Kitchen Stations</option>
+              <option value="renovation">Kitchen Renovation</option>
+              <option value="not-sure">Not Sure Yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="com-details">Tell Us About Your Project *</label>
+            <textarea id="com-details" name="details" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="com-timeline">Project Timeline</label>
+            <select id="com-timeline" name="timeline">
+              <option value="">Select timeline...</option>
+              <option value="asap">As soon as possible</option>
+              <option value="1-3months">1-3 months</option>
+              <option value="3-6months">3-6 months</option>
+              <option value="6-12months">6-12 months</option>
+              <option value="planning">Just planning ahead</option>
+            </select>
+          </div>
+          <button type="submit" class="form-submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const toggleBtns = document.querySelectorAll('.toggle-btn');
+      const contentSections = document.querySelectorAll('.content-section');
+
+      toggleBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          const target = this.dataset.target;
+
+          // Update active button
+          toggleBtns.forEach(b => b.classList.remove('active'));
+          this.classList.add('active');
+
+          // Show corresponding content
+          contentSections.forEach(section => {
+            section.classList.remove('active');
+            if (section.id === target) {
+              section.classList.add('active');
+            }
+          });
+
+          // Smooth scroll to content
+          document.querySelector('.content-section.active').scrollIntoView({
+            behavior: 'smooth'
+          });
+        });
+      });
+
+      // FAQ accordion
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const question = item.querySelector('.faq-question');
+        question.addEventListener('click', () => {
+          const isActive = item.classList.contains('active');
+          // Close all
+          faqItems.forEach(i => i.classList.remove('active'));
+          // Open clicked if it wasn't active
+          if (!isActive) {
+            item.classList.add('active');
+          }
+        });
+      });
+
+      // Form submission handling
+      const forms = document.querySelectorAll('.lead-form');
+      forms.forEach(form => {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const formData = new FormData(this);
+          const data = Object.fromEntries(formData);
+          console.log('Form submitted:', data);
+
+          // Show success message
+          const btn = this.querySelector('.form-submit');
+          const originalText = btn.textContent;
+          btn.textContent = 'Thank You!';
+          btn.style.background = '#27ae60';
+          btn.disabled = true;
+
+          // Reset after 3 seconds
+          setTimeout(() => {
+            btn.textContent = originalText;
+            btn.style.background = '';
+            btn.disabled = false;
+            this.reset();
+          }, 3000);
+        });
+      });
+    });
+  </script>
+
+  <!-- Placeholder Footer -->
+  <div class="placeholder-bar placeholder-footer">
+    Footer
+  </div>
+</body>
+</html>
